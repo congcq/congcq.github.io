@@ -1,0 +1,19 @@
+{
+ "name": "congcq",
+ "description": "jinsb repo",
+ "icon": "icon.png",
+ "packages": [
+  {
+   "id": "com.congcq.hynisloader",
+   "name": "HynisLoader",
+   "version": "1.4.3",
+   "author": "congcq",
+   "description": "Minecraft: Bedrock Edition tweak for iOS device that allow load RenderDragon Shader from Global Resource Packs.",
+   "section": "Tweaks",
+   "app": "com.mojang.minecraftpe",
+   "file": "source/tweaks/HynisLoader/package.json",
+   "sha256": "",
+   "icon": ""
+  }
+ ]
+}
